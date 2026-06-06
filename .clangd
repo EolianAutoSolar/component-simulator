@@ -1,0 +1,7 @@
+CompileFlags:
+  Add: 
+    - "--target=avr"
+  Remove:
+    - "-fno-fat-lto-objects"
+    - "-fno-use-linker-plugin"
+    - "-flto"
