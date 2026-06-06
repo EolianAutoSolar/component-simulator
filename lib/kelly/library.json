@@ -1,0 +1,11 @@
+{
+    "name": "Kelly",
+    "version": "1.0.0",
+    "dependencies": {
+        "coryjfowler/mcp_can": "^1.5.1"
+    },
+    "build": {
+        "includeDir": ".",
+        "flags": "-I ../../include"
+    }
+}
